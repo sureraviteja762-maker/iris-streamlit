@@ -12,7 +12,7 @@ st.header("Iris Flower classification")
 sl=st.number_input("Enter sepal length")
 sw=st.number_input("Enter sepal width")
 pl=st.number_input("Enter petal length")
-pw=st.number_input("Enter sepal width")
+pw=st.number_input("Enter petal width")
 
 y_pred=model.predict([[sl,sw,pl,pw]])
 op=data.target_names[y_pred[0]]
